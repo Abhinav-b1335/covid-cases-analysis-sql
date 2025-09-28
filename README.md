@@ -46,5 +46,8 @@ The dataset contains global COVID-19 statistics with **59 columns**, including:
 
 ---
 
- **Author**: *Abhinav Bharti*  
+Author & Contact
 
+**Abhinav Bharti**
+
+Email: abhinav.b1335@gmail.com
